@@ -132,8 +132,8 @@ body{margin:0;background:var(--u-bg);color:var(--u-ink);font:15px/1.5 -apple-sys
 #elo-keret.mobil{max-width:414px;margin:14px auto 0;border:12px solid #1d1b18;border-radius:44px;height:min(820px,calc(100vh - 96px));overflow-y:auto;overflow-x:hidden;scroll-margin-top:74px}
 .vl-elo-sec.mobil-nezet .vl-elo-fej{position:relative;top:auto;border-radius:18px}
 .mz-demo{display:none}
-.vl-prev .elo-root[data-mozgas="m6"] > .sec{display:none}
-.vl-prev .elo-root[data-mozgas="m6"] > .mz-demo{display:block;padding:16px 0 10px;background:var(--c-tint)}
+#kat-mozgas .vl-prev .elo-root[data-mozgas="m6"] > .sec{display:none}
+#kat-mozgas .vl-prev .elo-root[data-mozgas="m6"] > .mz-demo{display:block;padding:16px 0 10px;background:var(--c-tint)}
 .mz-demo .mzd-tel{width:250px;margin:0 auto;border:9px solid #1d1b18;border-radius:30px;height:330px;overflow:hidden;background:var(--c-paper)}
 .mz-demo .mzd-g{height:100%;overflow-y:auto;scrollbar-width:none;padding:12px 12px 120px}
 .mz-demo .mzd-g::-webkit-scrollbar{display:none}
@@ -1870,7 +1870,7 @@ window.addEventListener('resize', function(){ GEN++; nyKer(); });
 
 W.lapoz = function(host){
   if (!host || !host.querySelectorAll) return;
-  var hol = RMf() ? '' : mzv(host, 'pakli'), nyil = !RMf() && mzv(host, 'nyilik') === '1';
+  var hol = (RMf() || (host.closest && host.closest('.vl-prev'))) ? '' : mzv(host, 'pakli'), nyil = !RMf() && mzv(host, 'nyilik') === '1';
   $$(host, '.mz-pakli').forEach(function(c){ c.classList.remove('mz-pakli'); });
   $$(host, '.mz-pk').forEach(function(k){ k.classList.remove('mz-pk'); k.style.removeProperty('--pk'); });
   $$(host, '[data-mz-clip]').forEach(function(e){ e.style.overflow = ''; e.removeAttribute('data-mz-clip'); });
@@ -2364,7 +2364,7 @@ setInterval(function(){ if (mozgAuto) mozgLathato.forEach(mozgUjra); }, 4000);
 (function(){
   function sima(y){ return y < .5 ? 2 * y * y : 1 - Math.pow(-2 * y + 2, 2) / 2; }
   function lep(t){
-    $$('.vl-prev .elo-root[data-mozgas="m6"] .mzd-g').forEach(function(g){
+    $$('#kat-mozgas .vl-prev .elo-root[data-mozgas="m6"] .mzd-g').forEach(function(g){
       if (!g.offsetParent || !mozgAuto) return;
       var max = g.scrollHeight - g.clientHeight; if (max <= 0) return;
       var per = (g.closest('.vl-lassu') ? 15000 : 7000), szun = 1400, kor = 2 * per + 2 * szun, x = t % kor, y;
