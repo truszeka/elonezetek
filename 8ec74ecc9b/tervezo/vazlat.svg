@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Pergola vázlata">
+  <rect width="640" height="420" fill="#F8FAFB"/>
+  <!-- Törtfehér homlokzati fal -->
+  <polygon points="80,60 440,35 440,295 80,320" fill="#ECE9E2" stroke="#D1CEC6" stroke-width="2"/>
+  <!-- Teraszburkolat -->
+  <polygon points="80,320 440,295 575,355 205,390" fill="#D7D5CE" stroke="#C5C2B8" stroke-width="2"/>
+  <!-- Hátsó gerenda a homlokzaton -->
+  <polygon points="120,120 400,98 400,126 120,148" fill="#2F3539"/>
+  <!-- Bal és jobb oldali gerendák -->
+  <polygon points="120,120 250,152 250,182 120,148" fill="#383E42"/>
+  <polygon points="400,98 530,128 530,158 400,126" fill="#464D52"/>
+  <!-- Világos lamellák (homlokzattal párhuzamos) -->
+  <g fill="#F1F0EA" stroke="#C9C7BF" stroke-width="1.2">
+    <polygon points="142,126 392,107 408,111 158,130"/>
+    <polygon points="164,132 414,113 430,117 180,136"/>
+    <polygon points="186,138 436,119 452,123 202,142"/>
+    <polygon points="208,144 458,125 474,129 224,148"/>
+    <polygon points="230,150 480,131 496,135 246,154"/>
+    <polygon points="252,155 502,136 518,140 268,159"/>
+  </g>
+  <!-- Elülső felső gerenda (31 cm keret) -->
+  <polygon points="250,152 530,128 530,160 250,184" fill="#383E42" stroke="#262B2E" stroke-width="1.5"/>
+  <!-- Két elülső sarokoszlop (17x17 cm) -->
+  <polygon points="250,184 268,182 268,368 250,370" fill="#383E42" stroke="#262B2E" stroke-width="1.5"/>
+  <polygon points="512,162 530,160 530,336 512,338" fill="#383E42" stroke="#262B2E" stroke-width="1.5"/>
+</svg>
