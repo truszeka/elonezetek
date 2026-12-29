@@ -1,0 +1,15 @@
+{
+  "current": null,
+  "preview": "gibus-2020-1",
+  "releases": [
+    {
+      "version": "gibus-2020-1",
+      "file": "gibus-2020-1.json",
+      "sha256": "5ef39e3e6464ac809c9b76e348b467659e1cc1e6abc59fa3bf9002d05140ece2",
+      "publishedAt": "2026-12-28",
+      "replacedAt": null,
+      "supportUntil": null,
+      "withdrawn": false
+    }
+  ]
+}

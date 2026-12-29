@@ -1,0 +1,1519 @@
+{
+  "schemaVersion": 1,
+  "version": "gibus-2020-1",
+  "approval": "preview",
+  "models": [
+    {
+      "id": "MED-VARIA",
+      "name": "MED VARIA",
+      "maker": "Gibus",
+      "family": "bioclimatic",
+      "projectType": "Bioklimatikus pergola",
+      "summary": "Lamellás tetejű alumínium pergola 170 mm-es oszlopokkal és 310 mm magas kerettel.",
+      "roof": {
+        "kind": "louver",
+        "tilt": {
+          "min": 0,
+          "max": 120,
+          "step": 5
+        },
+        "shade": false
+      },
+      "profiles": [
+        {
+          "id": "MED-VARIA-170",
+          "name": "170 × 170 mm-es oszlop",
+          "postMm": 170,
+          "frameHeightMm": 310
+        }
+      ],
+      "blade": {
+        "widthMm": 237,
+        "thicknessMm": 43,
+        "maxPitchMm": 222
+      },
+      "freeHeight": {
+        "min": 2400,
+        "max": 3000,
+        "step": 50
+      },
+      "defaults": {
+        "mount": "wall",
+        "widthMm": 4000,
+        "depthMm": 3000,
+        "freeHeightMm": 2400
+      },
+      "frameFinishes": [
+        "ral-7016-satin",
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "roofFinishes": [
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-7016-satin",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "mounts": [
+        {
+          "mount": "free",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 6000,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 6200,
+                "max": 7400,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 18. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wall",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 6000,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 6200,
+                "max": 7400,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 19. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wallLateral",
+          "axis": "depth",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 170
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 6000,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 6200,
+                "max": 7400,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 20. o., a 100 mm-es lépésköz becsült"
+        }
+      ],
+      "closures": [
+        {
+          "id": "slidingGlass",
+          "label": "Glisse tolóüveg",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [
+            "left",
+            "right",
+            "center"
+          ],
+          "minWidthMm": 1250,
+          "maxWidthMm": 14000,
+          "maxHeightMm": null,
+          "panelSets": [
+            {
+              "panels": 2,
+              "tracks": 2,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1250,
+              "maxMm": 3000
+            },
+            {
+              "panels": 3,
+              "tracks": 3,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1790,
+              "maxMm": 4400
+            },
+            {
+              "panels": 4,
+              "tracks": 4,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2320,
+              "maxMm": 6000
+            },
+            {
+              "panels": 5,
+              "tracks": 5,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2860,
+              "maxMm": 7200
+            },
+            {
+              "panels": 4,
+              "tracks": 2,
+              "opening": [
+                "center"
+              ],
+              "minMm": 2450,
+              "maxMm": 6000
+            },
+            {
+              "panels": 6,
+              "tracks": 3,
+              "opening": [
+                "center"
+              ],
+              "minMm": 3520,
+              "maxMm": 8600
+            },
+            {
+              "panels": 8,
+              "tracks": 4,
+              "opening": [
+                "center"
+              ],
+              "minMm": 4590,
+              "maxMm": 11600
+            },
+            {
+              "panels": 10,
+              "tracks": 5,
+              "opening": [
+                "center"
+              ],
+              "minMm": 5660,
+              "maxMm": 14000
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 31. o."
+        }
+      ],
+      "shades": [
+        {
+          "id": "zip",
+          "label": "ZIP árnyékoló",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [],
+          "minWidthMm": null,
+          "maxWidthMm": null,
+          "maxHeightMm": null,
+          "panelSets": [],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 38. o."
+        }
+      ],
+      "pairs": [],
+      "extras": [
+        {
+          "id": "led",
+          "label": "Kerületi LED-világítás",
+          "requires": null,
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 32. és 38. o."
+        }
+      ],
+      "status": "estimated",
+      "source": "GIBUS katalógus 2020, 38. o., lamellaosztás a prototípusból, lépésközök és alapméret becsült"
+    },
+    {
+      "id": "MED-TWIST",
+      "name": "MED TWIST",
+      "maker": "Gibus",
+      "family": "bioclimatic",
+      "projectType": "Bioklimatikus pergola",
+      "summary": "Lamellás tetejű alumínium pergola 150 mm-es oszlopokkal és 310 mm magas kerettel.",
+      "roof": {
+        "kind": "louver",
+        "tilt": {
+          "min": 0,
+          "max": 120,
+          "step": 5
+        },
+        "shade": false
+      },
+      "profiles": [
+        {
+          "id": "MED-TWIST-150",
+          "name": "150 × 150 mm-es oszlop",
+          "postMm": 150,
+          "frameHeightMm": 310
+        }
+      ],
+      "blade": {
+        "widthMm": 237,
+        "thicknessMm": 43,
+        "maxPitchMm": 222
+      },
+      "freeHeight": {
+        "min": 2400,
+        "max": 3000,
+        "step": 50
+      },
+      "defaults": {
+        "mount": "wall",
+        "widthMm": 4000,
+        "depthMm": 3000,
+        "freeHeightMm": 2400
+      },
+      "frameFinishes": [
+        "ral-7016-satin",
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "roofFinishes": [
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-7016-satin",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "mounts": [
+        {
+          "mount": "free",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 2100,
+                "max": 6700,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 6900,
+                "max": 7500,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 21. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wall",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 2100,
+                "max": 6700,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "depth": {
+                "min": 6900,
+                "max": 7500,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 22. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wallLateral",
+          "axis": "depth",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2100,
+                "max": 6700,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 6900,
+                "max": 7500,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 5000,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 23. o., a 100 mm-es lépésköz becsült"
+        }
+      ],
+      "closures": [
+        {
+          "id": "slidingGlass",
+          "label": "Glisse tolóüveg",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [
+            "left",
+            "right",
+            "center"
+          ],
+          "minWidthMm": 1250,
+          "maxWidthMm": 14000,
+          "maxHeightMm": null,
+          "panelSets": [
+            {
+              "panels": 2,
+              "tracks": 2,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1250,
+              "maxMm": 3000
+            },
+            {
+              "panels": 3,
+              "tracks": 3,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1790,
+              "maxMm": 4400
+            },
+            {
+              "panels": 4,
+              "tracks": 4,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2320,
+              "maxMm": 6000
+            },
+            {
+              "panels": 5,
+              "tracks": 5,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2860,
+              "maxMm": 7200
+            },
+            {
+              "panels": 4,
+              "tracks": 2,
+              "opening": [
+                "center"
+              ],
+              "minMm": 2450,
+              "maxMm": 6000
+            },
+            {
+              "panels": 6,
+              "tracks": 3,
+              "opening": [
+                "center"
+              ],
+              "minMm": 3520,
+              "maxMm": 8600
+            },
+            {
+              "panels": 8,
+              "tracks": 4,
+              "opening": [
+                "center"
+              ],
+              "minMm": 4590,
+              "maxMm": 11600
+            },
+            {
+              "panels": 10,
+              "tracks": 5,
+              "opening": [
+                "center"
+              ],
+              "minMm": 5660,
+              "maxMm": 14000
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 31. o."
+        }
+      ],
+      "shades": [
+        {
+          "id": "zip",
+          "label": "ZIP árnyékoló",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [],
+          "minWidthMm": null,
+          "maxWidthMm": 6000,
+          "maxHeightMm": 4000,
+          "panelSets": [],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 29. o."
+        }
+      ],
+      "pairs": [],
+      "extras": [
+        {
+          "id": "led",
+          "label": "Kerületi LED-világítás",
+          "requires": null,
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 32. és 38. o."
+        }
+      ],
+      "status": "estimated",
+      "source": "GIBUS katalógus 2020, 38. o., lamellaosztás a prototípusból, lépésközök és alapméret becsült"
+    },
+    {
+      "id": "MED-JOY",
+      "name": "MED JOY",
+      "maker": "Gibus",
+      "family": "bioclimatic",
+      "projectType": "Bioklimatikus pergola",
+      "summary": "Lamellás tetejű alumínium pergola 130 mm-es oszlopokkal és 250 mm magas kerettel.",
+      "roof": {
+        "kind": "louver",
+        "tilt": {
+          "min": 0,
+          "max": 120,
+          "step": 5
+        },
+        "shade": false
+      },
+      "profiles": [
+        {
+          "id": "MED-JOY-130",
+          "name": "130 × 130 mm-es oszlop",
+          "postMm": 130,
+          "frameHeightMm": 250
+        }
+      ],
+      "blade": {
+        "widthMm": 237,
+        "thicknessMm": 43,
+        "maxPitchMm": 222
+      },
+      "freeHeight": {
+        "min": 2400,
+        "max": 3000,
+        "step": 50
+      },
+      "defaults": {
+        "mount": "wall",
+        "widthMm": 4000,
+        "depthMm": 3000,
+        "freeHeightMm": 2400
+      },
+      "frameFinishes": [
+        "ral-7016-satin",
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "roofFinishes": [
+        "ral-9010-satin",
+        "ral-1013-satin",
+        "inox-gibus-metallic",
+        "416-sable",
+        "ral-7016-satin",
+        "ral-8017-satin",
+        "bronze-matt",
+        "ral-9010-matt",
+        "ral-9016-matt",
+        "ral-1013-matt",
+        "ral-1015-matt",
+        "ral-7030-matt",
+        "ral-7032-matt",
+        "ral-7039-matt",
+        "ral-7035-matt",
+        "ral-7035-satin",
+        "ral-9006-matt",
+        "ral-9007-matt",
+        "ral-8019-matt",
+        "ral-9005-matt",
+        "ral-9010-sable",
+        "ral-1013-sable",
+        "ral-9007-sable",
+        "ral-9006-sable",
+        "ral-7016-sable",
+        "1247-sable",
+        "corten-sable"
+      ],
+      "mounts": [
+        {
+          "mount": "free",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "depth": {
+                "min": 2100,
+                "max": 6100,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "depth": {
+                "min": 6300,
+                "max": 6900,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 24. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wall",
+          "axis": "width",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "depth": {
+                "min": 2100,
+                "max": 6100,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "depth": {
+                "min": 6300,
+                "max": 6900,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 25. o., a 100 mm-es lépésköz becsült"
+        },
+        {
+          "mount": "wallLateral",
+          "axis": "depth",
+          "coupling": {
+            "maxBays": 2,
+            "sharedMm": 0
+          },
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2100,
+                "max": 6100,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "midPosts": false
+            },
+            {
+              "width": {
+                "min": 6300,
+                "max": 6900,
+                "step": 100
+              },
+              "depth": {
+                "min": 2000,
+                "max": 4500,
+                "step": 100
+              },
+              "midPosts": true
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 26. o., a 100 mm-es lépésköz becsült"
+        }
+      ],
+      "closures": [
+        {
+          "id": "slidingGlass",
+          "label": "Glisse tolóüveg",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [
+            "left",
+            "right",
+            "center"
+          ],
+          "minWidthMm": 1250,
+          "maxWidthMm": 14000,
+          "maxHeightMm": null,
+          "panelSets": [
+            {
+              "panels": 2,
+              "tracks": 2,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1250,
+              "maxMm": 3000
+            },
+            {
+              "panels": 3,
+              "tracks": 3,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 1790,
+              "maxMm": 4400
+            },
+            {
+              "panels": 4,
+              "tracks": 4,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2320,
+              "maxMm": 6000
+            },
+            {
+              "panels": 5,
+              "tracks": 5,
+              "opening": [
+                "left",
+                "right"
+              ],
+              "minMm": 2860,
+              "maxMm": 7200
+            },
+            {
+              "panels": 4,
+              "tracks": 2,
+              "opening": [
+                "center"
+              ],
+              "minMm": 2450,
+              "maxMm": 6000
+            },
+            {
+              "panels": 6,
+              "tracks": 3,
+              "opening": [
+                "center"
+              ],
+              "minMm": 3520,
+              "maxMm": 8600
+            },
+            {
+              "panels": 8,
+              "tracks": 4,
+              "opening": [
+                "center"
+              ],
+              "minMm": 4590,
+              "maxMm": 11600
+            },
+            {
+              "panels": 10,
+              "tracks": 5,
+              "opening": [
+                "center"
+              ],
+              "minMm": 5660,
+              "maxMm": 14000
+            }
+          ],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 31. o."
+        }
+      ],
+      "shades": [
+        {
+          "id": "zip",
+          "label": "ZIP árnyékoló",
+          "sides": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "openings": [],
+          "minWidthMm": null,
+          "maxWidthMm": 6000,
+          "maxHeightMm": 4000,
+          "panelSets": [],
+          "status": "sourced",
+          "source": "GIBUS katalógus 2020, 29. o."
+        }
+      ],
+      "pairs": [],
+      "extras": [],
+      "status": "estimated",
+      "source": "GIBUS katalógus 2020, 38. o., lamellaosztás a prototípusból, lépésközök és alapméret becsült"
+    },
+    {
+      "id": "MURANO-INTEGRALE-ZIP",
+      "name": "Murano Integrale Zip",
+      "maker": "LEWENS",
+      "family": "glassRoof",
+      "projectType": "Üvegtetős teraszfedés",
+      "summary": "Falhoz csatlakozó, elöl oszlopokon álló üvegtetős teraszfedés beépített tetőárnyékolóval.",
+      "roof": {
+        "kind": "glass",
+        "tilt": null,
+        "shade": true
+      },
+      "profiles": [
+        {
+          "id": "MURANO-120",
+          "name": "120 mm-es oszlop",
+          "postMm": 120,
+          "frameHeightMm": 200
+        }
+      ],
+      "blade": null,
+      "freeHeight": {
+        "min": 2400,
+        "max": 2400,
+        "step": 50
+      },
+      "defaults": {
+        "mount": "wall",
+        "widthMm": 4500,
+        "depthMm": 3500,
+        "freeHeightMm": 2400
+      },
+      "frameFinishes": [],
+      "roofFinishes": [],
+      "mounts": [
+        {
+          "mount": "wall",
+          "axis": "width",
+          "coupling": null,
+          "openSides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "bands": [
+            {
+              "width": {
+                "min": 2000,
+                "max": 7000,
+                "step": 100
+              },
+              "depth": {
+                "min": 1500,
+                "max": 5000,
+                "step": 100
+              },
+              "midPosts": false
+            }
+          ],
+          "status": "sourced",
+          "source": "https://teraszok.hu/termekek/murano-integrale-uvegteto-beepitett-teto-arnyekoloval/ (a 100 mm-es lépésköz becsült)"
+        }
+      ],
+      "closures": [
+        {
+          "id": "slidingGlass",
+          "label": "Üvegfal rendszer",
+          "sides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "openings": [
+            "left",
+            "right",
+            "center"
+          ],
+          "minWidthMm": null,
+          "maxWidthMm": null,
+          "maxHeightMm": null,
+          "panelSets": [],
+          "status": "estimated",
+          "source": "https://teraszok.hu/termekek/murano-integrale-uvegteto-beepitett-teto-arnyekoloval/"
+        }
+      ],
+      "shades": [
+        {
+          "id": "zip",
+          "label": "Oldalsó ZIP árnyékoló",
+          "sides": [
+            "A",
+            "B",
+            "D"
+          ],
+          "openings": [],
+          "minWidthMm": null,
+          "maxWidthMm": null,
+          "maxHeightMm": null,
+          "panelSets": [],
+          "status": "estimated",
+          "source": "https://teraszok.hu/termekek/murano-integrale-uvegteto-beepitett-teto-arnyekoloval/"
+        }
+      ],
+      "pairs": [],
+      "extras": [],
+      "status": "estimated",
+      "source": "https://teraszok.hu/termekek/murano-integrale-uvegteto-beepitett-teto-arnyekoloval/ (a profilméretek és a magasság becsült)"
+    }
+  ],
+  "finishes": [
+    {
+      "id": "ral-9010-satin",
+      "code": "RAL 9010",
+      "name": "fehér, szatén",
+      "hex": "#F4F4F0",
+      "roughness": 0.35,
+      "metalness": 0.18,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-1013-satin",
+      "code": "RAL 1013",
+      "name": "elefántcsont, szatén",
+      "hex": "#EAE6D5",
+      "roughness": 0.35,
+      "metalness": 0.18,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "inox-gibus-metallic",
+      "code": "INOX GIBUS",
+      "name": "világos inox, fémes",
+      "hex": "#C6C9CB",
+      "roughness": 0.34,
+      "metalness": 0.62,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "416-sable",
+      "code": "416",
+      "name": "Gibus antracit, szemcsés",
+      "hex": "#4A4B4E",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7016-satin",
+      "code": "RAL 7016",
+      "name": "antracit, szatén",
+      "hex": "#383E42",
+      "roughness": 0.35,
+      "metalness": 0.18,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-8017-satin",
+      "code": "RAL 8017",
+      "name": "barna, szatén",
+      "hex": "#44322A",
+      "roughness": 0.35,
+      "metalness": 0.18,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "bronze-matt",
+      "code": "BRONZE/BRONCE",
+      "name": "Gibus bronz, matt",
+      "hex": "#59423A",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "standard",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9010-matt",
+      "code": "RAL 9010",
+      "name": "fehér, matt",
+      "hex": "#F2F2EE",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9016-matt",
+      "code": "RAL 9016",
+      "name": "fehér, matt",
+      "hex": "#ECEEE8",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-1013-matt",
+      "code": "RAL 1013",
+      "name": "elefántcsont, matt",
+      "hex": "#ECE7D3",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-1015-matt",
+      "code": "RAL 1015",
+      "name": "elefántcsont, matt",
+      "hex": "#E4DBBF",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7030-matt",
+      "code": "RAL 7030",
+      "name": "szürke, matt",
+      "hex": "#8E8D86",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7032-matt",
+      "code": "RAL 7032",
+      "name": "szürke, matt",
+      "hex": "#B5B2A3",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7039-matt",
+      "code": "RAL 7039",
+      "name": "szürke, matt",
+      "hex": "#6C6961",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7035-matt",
+      "code": "RAL 7035",
+      "name": "szürke, matt",
+      "hex": "#CBCFC9",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7035-satin",
+      "code": "RAL 7035",
+      "name": "szürke, szatén",
+      "hex": "#CDD1CC",
+      "roughness": 0.35,
+      "metalness": 0.18,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9006-matt",
+      "code": "RAL 9006",
+      "name": "szürke, matt",
+      "hex": "#A6A9AA",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9007-matt",
+      "code": "RAL 9007",
+      "name": "szürke, matt",
+      "hex": "#8C8C8A",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-8019-matt",
+      "code": "RAL 8019",
+      "name": "barna, matt",
+      "hex": "#3F3634",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9005-matt",
+      "code": "RAL 9005",
+      "name": "fekete, matt",
+      "hex": "#141517",
+      "roughness": 0.68,
+      "metalness": 0.12,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9010-sable",
+      "code": "RAL 9010",
+      "name": "fehér, szemcsés",
+      "hex": "#F0F1EE",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-1013-sable",
+      "code": "RAL 1013",
+      "name": "elefántcsont, szemcsés",
+      "hex": "#E6E1CF",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9007-sable",
+      "code": "RAL 9007",
+      "name": "szürke, szemcsés",
+      "hex": "#8E8F8D",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-9006-sable",
+      "code": "RAL 9006",
+      "name": "szürke, szemcsés",
+      "hex": "#A4A7A8",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "ral-7016-sable",
+      "code": "RAL 7016",
+      "name": "antracit, szemcsés",
+      "hex": "#394145",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "1247-sable",
+      "code": "1247",
+      "name": "Gibus barna, szemcsés",
+      "hex": "#443127",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    },
+    {
+      "id": "corten-sable",
+      "code": "CORTEN",
+      "name": "Gibus corten, szemcsés",
+      "hex": "#9E5D3E",
+      "roughness": 0.82,
+      "metalness": 0.16,
+      "group": "upon-request",
+      "sample": false,
+      "status": "estimated",
+      "source": "bioclimatic-pergola-szerkezet-szinek.pdf"
+    }
+  ]
+}
